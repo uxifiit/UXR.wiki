@@ -57,8 +57,8 @@ Click *Create* to submit the project.
 
 1. In session details you find list of completed recordings. 
 
-![Session recordings](https://github.com/uxifiit/UXR/raw/master/docs/user-manual/10_recordings.png)
+![Session recordings](https://github.com/uxifiit/UXR/raw/master/docs/user-manual/10_session_recordings.png)
 
 2. To download all recordings for session, click on the *Download* button in the Project details page.
 
-![Download session recordings](https://github.com/uxifiit/UXR/raw/master/docs/user-manual/11_download.png)
+![Download session recordings](https://github.com/uxifiit/UXR/raw/master/docs/user-manual/11_project_download.png)
